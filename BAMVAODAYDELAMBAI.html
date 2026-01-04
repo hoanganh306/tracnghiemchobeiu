@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trắc Nghiệm Quản Trị Học</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Trắc Nghiệm Quản Trị Học</h1>
+            <div class="stats-bar">
+                <span id="page-indicator">Trang 1/5</span>
+                <span id="progress-text">Đã làm: 0/107</span>
+            </div>
+        </header>
+
+        <div class="controls-top">
+            <div class="pagination-controls" style="margin-top: 0;">
+                <button id="prev-btn" class="btn btn-secondary" disabled>Trước</button>
+                <div id="pagination-numbers" class="pagination-numbers">
+                    <!-- Page numbers generated here -->
+                </div>
+                <button id="next-btn" class="btn btn-primary">Sau</button>
+            </div>
+
+            <button id="reset-page-btn" class="btn btn-outline-danger">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 12" />
+                    <path d="M3 3v9h9" />
+                </svg>
+                Làm lại trang này
+            </button>
+        </div>
+
+        <div id="quiz-list" class="quiz-list">
+            <!-- Questions rendered here -->
+        </div>
+
+
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="answers.js"></script> <!-- Generated AI Answers -->
+    <script src="script.js"></script>
+</body>
+
+</html>
